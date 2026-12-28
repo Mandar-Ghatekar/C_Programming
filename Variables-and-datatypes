@@ -1,0 +1,11 @@
+# include <stdio.h>
+int main(void) //Use void instead of empty parenthesis
+{
+    // Don't leave variable uninitialised
+	int birth_year = 2007;
+	float temp_deg = 45.0f;
+	char blood_grp = 'O';
+	
+	printf("Birth_Year:%d\nTemperature:%f\nBlood_Group:%c\n",birth_year,temp_deg,blood_grp);
+	return 0 ;
+}
